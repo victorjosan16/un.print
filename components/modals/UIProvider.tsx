@@ -7,6 +7,7 @@ import { UIContext, type ModalName, type ModalProps, type ToastTone } from "@/co
 import { AddExpenseModal, CloseOrderModal, ConfirmStatusModal, NewOrderModal, OrderDetailsModal, ReopenOrderModal } from "./order-modals";
 import { AddFromStockModal, MaterialModal, StockInModal } from "./stock-modals";
 import { ConfirmDeleteModal, ExportReportModal, InstallPwaModal, NewClientModal, NotificationsModal, ServiceModal } from "./misc-modals";
+import { asset } from "@/lib/base";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const REGISTRY: Record<ModalName, ComponentType<any>> = {
@@ -58,7 +59,7 @@ export function UIProvider({ children }: { children: ReactNode }) {
       }
     };
     window.addEventListener("beforeinstallprompt", onPrompt);
-    if ("serviceWorker" in navigator && process.env.NODE_ENV === "production") navigator.serviceWorker.register("/sw.js").catch(() => {});
+    if ("serviceWorker" in navigator && process.env.NODE_ENV === "production") navigator.serviceWorker.register(asset("/sw.js")).catch(() => {});
     return () => window.removeEventListener("beforeinstallprompt", onPrompt);
   }, [open]);
 

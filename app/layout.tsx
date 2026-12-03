@@ -1,13 +1,14 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { AppShell } from "@/components/shell/AppShell";
+import { asset } from "@/lib/base";
 
 export const metadata: Metadata = {
   title: { default: "un.print CRM", template: "%s · un.print CRM" },
   description: "CRM / mini-ERP pentru tipografie și produse personalizate — comenzi, producție, depozit și rapoarte.",
   applicationName: "un.print CRM",
   appleWebApp: { capable: true, title: "un.print", statusBarStyle: "black-translucent" },
-  icons: { icon: "/favicon.png", apple: "/apple-touch-icon.png" },
+  icons: { icon: asset("/favicon.png"), apple: asset("/apple-touch-icon.png") },
 };
 
 export const viewport: Viewport = {

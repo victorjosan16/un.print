@@ -75,6 +75,7 @@ function DesktopHeader({ onSearch }: { onSearch: () => void }) {
             const Icon = item.icon;
             return (
               <Link
+                prefetch={item.href === "/" ? false : undefined}
                 key={item.href}
                 href={item.href}
                 aria-current={active ? "page" : undefined}
@@ -166,7 +167,7 @@ function BottomNav() {
           const active = isActive(pathname, item.href);
           const Icon = item.icon;
           return (
-            <Link key={item.href} href={item.href} className="flex flex-col items-center justify-center gap-1" aria-current={active ? "page" : undefined}>
+            <Link key={item.href} href={item.href} prefetch={item.href === "/" ? false : undefined} className="flex flex-col items-center justify-center gap-1" aria-current={active ? "page" : undefined}>
               <span className={clsx("flex h-8 w-12 items-center justify-center rounded-xl transition", active ? "bg-sun-400 text-navy-950 shadow-cta" : "text-navy-400")}>
                 <Icon className="h-[20px] w-[20px]" strokeWidth={active ? 2.3 : 1.9} />
               </span>

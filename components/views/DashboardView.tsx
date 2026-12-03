@@ -28,6 +28,7 @@ import { Card, CardHeader, IconTile, Progress, ServiceIcon, StatusBadge, StockBa
 import { useUI } from "@/components/ui/ui-context";
 import { PageContainer } from "@/components/shell/Page";
 import { Deadline, OrderActions, OrderCard, itemsSummary, kindOf } from "./shared";
+import { asset } from "@/lib/base";
 
 export function DashboardView() {
   const ui = useUI();
@@ -75,7 +76,7 @@ export function DashboardView() {
               <BannerStat icon={Wallet} label="Încasat azi" value="1.850 MDL" />
             </div>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/brand/mascot-sm.png" alt="Mascota un.print" className="h-[150px] w-auto drop-shadow-[0_18px_30px_rgb(0_0_0/0.35)] xl:h-[168px]" />
+            <img src={asset("/brand/mascot-sm.png")} alt="Mascota un.print" className="h-[150px] w-auto drop-shadow-[0_18px_30px_rgb(0_0_0/0.35)] xl:h-[168px]" />
           </div>
         </div>
       </section>

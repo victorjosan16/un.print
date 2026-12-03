@@ -61,7 +61,7 @@ export function GalleryView() {
         <h2 className="mt-8 mb-3 text-[13px] font-bold tracking-wide text-navy-500 uppercase">Ecrane</h2>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {SCREENS.map((s) => (
-            <Link key={s.href} href={s.href} className="card flex items-center gap-3 p-4 transition hover:shadow-raise">
+            <Link key={s.href} href={s.href} prefetch={s.href === "/" ? false : undefined} className="card flex items-center gap-3 p-4 transition hover:shadow-raise">
               <IconTile icon={s.icon} tone="navy" size={38} />
               <span className="text-[13.5px] font-semibold">{s.title}</span>
             </Link>

@@ -1,8 +1,13 @@
+import { Suspense } from "react";
+import { UrlTabView } from "@/components/views/UrlTabView";
 import { ServicesView } from "@/components/views/ServicesView";
 
 export const metadata = { title: "Servicii" };
 
-export default async function Page({ searchParams }: { searchParams: Promise<{ tab?: string }> }) {
-  const { tab } = await searchParams;
-  return <ServicesView initialTab={tab} />;
+export default function Page() {
+  return (
+    <Suspense fallback={<ServicesView />}>
+      <UrlTabView view="servicii" />
+    </Suspense>
+  );
 }

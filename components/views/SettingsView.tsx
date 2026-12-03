@@ -37,6 +37,7 @@ import { amount, mdl, n0 } from "@/lib/format";
 import { Avatar, Badge, Card, Checkbox, Field, IconTile, Segmented, Toggle } from "@/components/ui/primitives";
 import { useUI } from "@/components/ui/ui-context";
 import { PageContainer, SubNav, setTabParam } from "@/components/shell/Page";
+import { asset } from "@/lib/base";
 
 type Cat = { id: string; label: string; icon: LucideIcon; desc: string };
 const CATS: Cat[] = [
@@ -179,11 +180,11 @@ function Company() {
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
           <div className="flex h-28 w-48 items-center justify-center rounded-2xl border border-line bg-white p-3">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/brand/logo-full-sm.png" alt="Logo un.print" className="max-h-full w-auto" />
+            <img src={asset("/brand/logo-full-sm.png")} alt="Logo un.print" className="max-h-full w-auto" />
           </div>
           <div className="flex h-28 w-48 items-center justify-center rounded-2xl bg-navy-950 p-3">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/brand/mascot-sm.png" alt="Mascota un.print" className="max-h-full w-auto" />
+            <img src={asset("/brand/mascot-sm.png")} alt="Mascota un.print" className="max-h-full w-auto" />
           </div>
           <div className="space-y-2">
             <button className="btn btn-secondary"><Upload className="h-4 w-4" /> Încarcă logo nou</button>

@@ -31,6 +31,7 @@ import { amount, mdl } from "@/lib/format";
 import { ConfirmModal, Modal } from "@/components/ui/Modal";
 import { Checkbox, Field, IconTile, Segmented, Tabs, Toggle, type Tone } from "@/components/ui/primitives";
 import { useUI } from "@/components/ui/ui-context";
+import { asset } from "@/lib/base";
 
 type Base = { onClose: () => void };
 
@@ -502,7 +503,7 @@ export function InstallPwaModal({ onClose }: Base) {
     >
       <div className="splash-bg relative flex items-center gap-4 overflow-hidden rounded-3xl p-5 text-white">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/icon-192.png" alt="" className="h-16 w-16 rounded-2xl shadow-raise ring-1 ring-white/20" />
+        <img src={asset("/icon-192.png")} alt="" className="h-16 w-16 rounded-2xl shadow-raise ring-1 ring-white/20" />
         <div>
           <p className="text-[17px] font-extrabold">un.print CRM</p>
           <p className="text-[12.5px] text-white/65">Comenzi, producție și stocuri — în buzunar.</p>

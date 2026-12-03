@@ -13,6 +13,16 @@ npm run build && npm start   # build de producție (service worker activ)
 npm run typecheck
 ```
 
+## Publicare (GitHub Pages)
+
+Demo live: **https://victorjosan16.github.io/un.print/**
+
+Workflow-ul `.github/workflows/pages.yml` construiește la fiecare push un export static (`GITHUB_PAGES=1` → folderul `out/`, prefix `/un.print`) și îl publică pe GitHub Pages. Local:
+
+```bash
+GITHUB_PAGES=1 npx next build --no-lint   # rezultat în out/
+```
+
 ## Ecrane
 
 | Rută | Ecran |

@@ -132,15 +132,15 @@ export const SUPPLIERS = ["PrintMarket SRL", "PrintSupply SRL", "TextilPro SRL",
 /* ───────── Clienți ───────── */
 export type Client = { id: string; name: string; type: "PJ" | "PF"; contact: string; phone: string; email: string; city: string; orders: number; total: number; idno?: string };
 export const CLIENTS: Client[] = [
-  { id: "c1", name: "Maria Rusu", type: "PF", contact: "Maria Rusu", phone: "+373 69 123 456", email: "maria.rusu@mail.md", city: "Chișinău, bd. Dacia 45, ap. 12", orders: 6, total: 2840 },
-  { id: "c2", name: "Andrei Popa", type: "PF", contact: "Andrei Popa", phone: "+373 68 456 789", email: "andrei.popa@gmail.com", city: "Chișinău, str. Ismail 88", orders: 3, total: 1150 },
-  { id: "c3", name: "Elena Luca", type: "PF", contact: "Elena Luca", phone: "+373 79 222 333", email: "elena.luca@mail.md", city: "Chișinău, Botanica", orders: 4, total: 980 },
+  { id: "c1", name: "Maria Rusu", type: "PF", contact: "Maria Rusu", phone: "+373 69 123 456", email: "maria.rusu@exemplu.md", city: "Chișinău, bd. Dacia 45, ap. 12", orders: 6, total: 2840 },
+  { id: "c2", name: "Andrei Popa", type: "PF", contact: "Andrei Popa", phone: "+373 68 456 789", email: "andrei.popa@exemplu.md", city: "Chișinău, str. Ismail 88", orders: 3, total: 1150 },
+  { id: "c3", name: "Elena Luca", type: "PF", contact: "Elena Luca", phone: "+373 79 222 333", email: "elena.luca@exemplu.md", city: "Chișinău, Botanica", orders: 4, total: 980 },
   { id: "c4", name: "Ion Ceban", type: "PF", contact: "Ion Ceban", phone: "+373 69 777 888", email: "", city: "Ialoveni", orders: 2, total: 1050 },
-  { id: "c5", name: "Vasile Rotaru", type: "PF", contact: "Vasile Rotaru", phone: "+373 60 111 222", email: "v.rotaru@mail.md", city: "Chișinău, Râșcani", orders: 5, total: 2210 },
-  { id: "c6", name: "Cafeneaua Aroma SRL", type: "PJ", contact: "Cristina Gîrla", phone: "+373 68 333 444", email: "office@aroma.md", city: "Chișinău, str. 31 August 1989, 78", orders: 9, total: 6420, idno: "1018600012345" },
+  { id: "c5", name: "Vasile Rotaru", type: "PF", contact: "Vasile Rotaru", phone: "+373 60 111 222", email: "v.rotaru@exemplu.md", city: "Chișinău, Râșcani", orders: 5, total: 2210 },
+  { id: "c6", name: "Cafeneaua Aroma SRL", type: "PJ", contact: "Cristina Gîrla", phone: "+373 68 333 444", email: "office@exemplu.md", city: "Chișinău, str. 31 August 1989, 78", orders: 9, total: 6420, idno: "1018600012345" },
   { id: "c7", name: "Dorin Toma", type: "PF", contact: "Dorin Toma", phone: "+373 69 555 666", email: "", city: "Bălți", orders: 1, total: 1200 },
-  { id: "c8", name: "Liceul Teoretic „M. Eminescu”", type: "PJ", contact: "Natalia Ivancu", phone: "+373 69 777 000", email: "secretariat@ltme.md", city: "Chișinău, Centru", orders: 3, total: 4350, idno: "1012620004567" },
-  { id: "c9", name: "Alexandru Sava", type: "PF", contact: "Alexandru Sava", phone: "+373 68 444 111", email: "a.sava@gmail.com", city: "Chișinău, Ciocana", orders: 2, total: 1300 },
+  { id: "c8", name: "Liceul Teoretic „M. Eminescu”", type: "PJ", contact: "Natalia Ivancu", phone: "+373 69 777 000", email: "secretariat@exemplu.md", city: "Chișinău, Centru", orders: 3, total: 4350, idno: "1012620004567" },
+  { id: "c9", name: "Alexandru Sava", type: "PF", contact: "Alexandru Sava", phone: "+373 68 444 111", email: "a.sava@exemplu.md", city: "Chișinău, Ciocana", orders: 2, total: 1300 },
   { id: "c10", name: "Irina Moraru", type: "PF", contact: "Irina Moraru", phone: "+373 78 999 333", email: "", city: "Chișinău, Buiucani", orders: 1, total: 300 },
 ];
 export const clientByName = (name: string) => CLIENTS.find((c) => c.name === name);
